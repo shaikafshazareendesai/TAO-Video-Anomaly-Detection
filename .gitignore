@@ -34,7 +34,7 @@ debug_frame_*.jpg
 event_*.jpg
 seq_*.jpg
 Screenshot*.png
-presentation_assets/rendered_slides/
+presentation_assets/
 
 # OS & IDE
 .DS_Store
