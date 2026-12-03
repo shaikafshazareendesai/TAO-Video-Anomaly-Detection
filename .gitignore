@@ -1,0 +1,43 @@
+# Python & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+*.log
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Large Model Checkpoints (download separately)
+checkpoints/*.pt
+checkpoints/*.pth
+*.tar.gz
+*.zip
+
+# Raw Datasets & Large Feature/Segmentation Caches
+TAO-main/datasets/
+TAO-main/data/ped2/training/
+TAO-main/data/ped2/testing/
+TAO-main/data/ped2_gdrive_download/
+*.pkl
+
+# User Runtime Outputs & Test Clips
+TAO-main/outputs/runs/
+TAO-main/*.mp4
+TAO-main/test_mask_render.png
+
+# Temporary Debug / Screenshot Artifacts
+debug_frame_*.jpg
+event_*.jpg
+seq_*.jpg
+Screenshot*.png
+presentation_assets/rendered_slides/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

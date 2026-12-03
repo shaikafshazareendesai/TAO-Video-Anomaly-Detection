@@ -1,0 +1,168 @@
+{
+  "dataset": "UCSDped2",
+  "raw_source": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\datasets\\UCSD_Anomaly_Dataset.v1p2\\UCSDped2",
+  "native_resolution": [
+    240,
+    360
+  ],
+  "format": "JPEG (RGB)",
+  "train_clips": {
+    "01": {
+      "source_folder": "Train001",
+      "frame_count": 120,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\01"
+    },
+    "02": {
+      "source_folder": "Train002",
+      "frame_count": 150,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\02"
+    },
+    "03": {
+      "source_folder": "Train003",
+      "frame_count": 150,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\03"
+    },
+    "04": {
+      "source_folder": "Train004",
+      "frame_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\04"
+    },
+    "05": {
+      "source_folder": "Train005",
+      "frame_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\05"
+    },
+    "06": {
+      "source_folder": "Train006",
+      "frame_count": 150,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\06"
+    },
+    "07": {
+      "source_folder": "Train007",
+      "frame_count": 150,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\07"
+    },
+    "08": {
+      "source_folder": "Train008",
+      "frame_count": 120,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\08"
+    },
+    "09": {
+      "source_folder": "Train009",
+      "frame_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\09"
+    },
+    "10": {
+      "source_folder": "Train010",
+      "frame_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\10"
+    },
+    "11": {
+      "source_folder": "Train011",
+      "frame_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\11"
+    },
+    "12": {
+      "source_folder": "Train012",
+      "frame_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\12"
+    },
+    "13": {
+      "source_folder": "Train013",
+      "frame_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\13"
+    },
+    "14": {
+      "source_folder": "Train014",
+      "frame_count": 150,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\14"
+    },
+    "15": {
+      "source_folder": "Train015",
+      "frame_count": 150,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\15"
+    },
+    "16": {
+      "source_folder": "Train016",
+      "frame_count": 150,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\training\\frames\\16"
+    }
+  },
+  "test_clips": {
+    "01": {
+      "source_folder": "Test001",
+      "frame_count": 180,
+      "gt_mask_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\testing\\frames\\01"
+    },
+    "02": {
+      "source_folder": "Test002",
+      "frame_count": 180,
+      "gt_mask_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\testing\\frames\\02"
+    },
+    "03": {
+      "source_folder": "Test003",
+      "frame_count": 150,
+      "gt_mask_count": 150,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\testing\\frames\\03"
+    },
+    "04": {
+      "source_folder": "Test004",
+      "frame_count": 180,
+      "gt_mask_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\testing\\frames\\04"
+    },
+    "05": {
+      "source_folder": "Test005",
+      "frame_count": 150,
+      "gt_mask_count": 150,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\testing\\frames\\05"
+    },
+    "06": {
+      "source_folder": "Test006",
+      "frame_count": 180,
+      "gt_mask_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\testing\\frames\\06"
+    },
+    "07": {
+      "source_folder": "Test007",
+      "frame_count": 180,
+      "gt_mask_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\testing\\frames\\07"
+    },
+    "08": {
+      "source_folder": "Test008",
+      "frame_count": 180,
+      "gt_mask_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\testing\\frames\\08"
+    },
+    "09": {
+      "source_folder": "Test009",
+      "frame_count": 120,
+      "gt_mask_count": 120,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\testing\\frames\\09"
+    },
+    "10": {
+      "source_folder": "Test010",
+      "frame_count": 150,
+      "gt_mask_count": 150,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\testing\\frames\\10"
+    },
+    "11": {
+      "source_folder": "Test011",
+      "frame_count": 180,
+      "gt_mask_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\testing\\frames\\11"
+    },
+    "12": {
+      "source_folder": "Test012",
+      "frame_count": 180,
+      "gt_mask_count": 180,
+      "destination": "C:\\Users\\mahab\\Desktop\\TAO-main\\TAO-main\\data\\ped2\\testing\\frames\\12"
+    }
+  },
+  "total_train_frames": 2550,
+  "total_test_frames": 2010,
+  "errors": []
+}

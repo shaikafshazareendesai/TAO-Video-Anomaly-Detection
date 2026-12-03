@@ -1,0 +1,59 @@
+# TAO Configuration for UCSD Ped2 Dataset
+# CVPR 2025: Track Any Anomalous Object
+
+dataset:
+  name: "ped2"
+  root_dir: "data/ped2"
+  raw_dir: "datasets/UCSD_Anomaly_Dataset.v1p2/UCSDped2"
+  frame_width: 360
+  frame_height: 240
+  channels: 3
+  train_clips: 16
+  train_frames: 2550
+  test_clips: 12
+  test_frames: 2010
+
+paths:
+  train_frames: "data/ped2/training/frames"
+  test_frames: "data/ped2/testing/frames"
+  train_flows: "data/ped2/training/flows"
+  test_flows: "data/ped2/testing/flows"
+  train_bboxes: "data/ped2/ped2_bboxes_train.npy"
+  test_bboxes: "data/ped2/ped2_bboxes_test.npy"
+  train_clip_lengths: "data/ped2/train_clip_lengths.npy"
+  test_clip_lengths: "data/ped2/test_clip_lengths.npy"
+  gt_mat: "data/ped2/ped2.mat"
+  extracted_features: "extract_anomalous_boxes/extracted_features/ped2"
+
+models:
+  clip:
+    architecture: "ViT-B/16"
+  sam2:
+    base_checkpoint: "checkpoints/sam2_hiera_base_plus.pt"
+    base_checkpoint_alt: "../checkpoints/sam2_hiera_base_plus.pt"
+    large_checkpoint: "checkpoints/sam2_hiera_large.pt"
+    config: "configs/sam2/sam2_hiera_b+.yaml"
+    device: "auto"
+
+inference:
+  scoring:
+    sigma: 3
+    velocity_weight: 1.0
+    pose_weight: 1.0
+    deep_weight: 1.0
+    anomaly_threshold: 9.0
+  robust_filtering:
+    iou_threshold: 0.3
+    distance_threshold: 20
+    center_distance_threshold: 20
+    frame_interval: 5
+    min_consecutive_detections: 3
+
+outputs:
+  base_dir: "outputs/ped2"
+  anomaly_scores: "outputs/ped2/anomaly_scores"
+  bounding_boxes: "outputs/ped2/bounding_boxes"
+  visualizations: "outputs/ped2/visualizations"
+  segmentation: "outputs/ped2/segmentation"
+  evaluation: "outputs/ped2/evaluation"
+  segmentation_pickle: "all_video_segments_10.pkl"

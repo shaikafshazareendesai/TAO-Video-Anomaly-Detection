@@ -1,0 +1,22 @@
+{
+  "dataset": "UCSDped2",
+  "frame_level_metrics": {
+    "micro_auroc": 58.89,
+    "macro_auroc": 65.56,
+    "f1_score": 0.901,
+    "best_threshold": 0.7841,
+    "accuracy": 81.99
+  },
+  "pixel_level_metrics": {
+    "pixel_auroc": 49.96,
+    "pixel_ap": 1.14,
+    "pixel_aupro": 0.94,
+    "pixel_f1": 0.0017
+  },
+  "object_level_metrics": {
+    "tbdc": 0.983,
+    "rbdc": 0.983
+  },
+  "visualizations_generated": 7,
+  "status": "PASS"
+}
